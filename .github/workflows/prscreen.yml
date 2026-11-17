@@ -12,4 +12,4 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: sreevar2005/pr_Sentinel_final@ef85cb7213f40c4154d230bc0c53d6b4d211b4e8
+      - uses: sreevar2005/prscreen@ef85cb7213f40c4154d230bc0c53d6b4d211b4e8
